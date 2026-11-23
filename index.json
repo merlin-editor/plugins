@@ -1,6 +1,6 @@
 {
-  "expires": "2026-12-16T11:28:51Z",
-  "generated": "2026-11-16T11:28:51Z",
+  "expires": "2026-12-23T12:53:24Z",
+  "generated": "2026-11-23T12:53:24Z",
   "plugins": {
     "antigravity": {
       "badge": "AG",
@@ -904,5 +904,5 @@
     }
   },
   "schema": 1,
-  "serial": 4
+  "serial": 5
 }
